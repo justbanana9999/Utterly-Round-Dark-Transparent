@@ -1,1 +1,1 @@
-Replace the contents in ~/.local/share/aurorae/themes/ with the files available here.
+Replace the contents in ~/.local/share/aurorae/themes/Utterly-Round-Dark with the files available here.
